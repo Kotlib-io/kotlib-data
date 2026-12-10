@@ -1,0 +1,180 @@
+{
+  "id": "coil",
+  "name": "Coil",
+  "publisher": "Coil contributors",
+  "iconUrl": "assets/logos/coil.png",
+  "summary": {
+    "en": "Image loading for Compose Multiplatform.",
+    "fa": "بارگذاری تصویر در کامپوز مولتی‌پلتفرم."
+  },
+  "categoryIds": [
+    "images"
+  ],
+  "tags": [
+    "compose",
+    "image",
+    "cache",
+    "تصویر"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js",
+    "wasm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/coil-kt/coil",
+  "latestStableVersion": "3.2.0",
+  "stars": null,
+  "isOfficial": false,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "compose",
+    "image",
+    "cache",
+    "تصویر"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Image loading for Compose Multiplatform.",
+      "fa": "بارگذاری تصویر در کامپوز مولتی‌پلتفرم."
+    },
+    "description": {
+      "en": "Load local and remote images into Compose with caching and asynchronous requests.",
+      "fa": "تصاویر محلی و شبکه را به‌صورت ناهمگام و با کش در کامپوز نمایش دهید."
+    },
+    "features": [
+      {
+        "en": "Compose integration",
+        "fa": "یکپارچگی با کامپوز"
+      },
+      {
+        "en": "Memory and disk caching",
+        "fa": "کش حافظه و دیسک"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/coil-kt/coil",
+    "documentation": "https://coil-kt.github.io/coil/getting_started/",
+    "website": "https://coil-kt.github.io/coil/",
+    "releases": "https://github.com/coil-kt/coil/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "compose",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "coil",
+    "artifacts": [
+      {
+        "id": "compose",
+        "name": "coil-compose",
+        "groupId": "io.coil-kt.coil3",
+        "artifactId": "coil-compose",
+        "alias": "coil-compose",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "3.2.0"
+        ]
+      },
+      {
+        "id": "network-ktor3",
+        "name": "coil-network-ktor3",
+        "groupId": "io.coil-kt.coil3",
+        "artifactId": "coil-network-ktor3",
+        "alias": "coil-network-ktor3",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "3.2.0"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "For network images add a network artifact and a compatible Ktor engine. Coil 3.2 requires JVM 11 bytecode for Compose artifacts.",
+        "fa": "برای تصاویر شبکه ماژول شبکه و موتور سازگار Ktor اضافه کنید. ماژول‌های کامپوز Coil 3.2 به بایت‌کد JVM 11 نیاز دارند."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "3.2.0",
+      "channel": "stable",
+      "releasedAt": null,
+      "releaseNotes": {
+        "en": "Pinned starter version; see upstream release notes.",
+        "fa": "نسخه نمونه ثابت؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/coil-kt/coil/releases"
+    }
+  ],
+  "examples": [
+    {
+      "id": "async-image",
+      "title": {
+        "en": "Display an image",
+        "fa": "نمایش تصویر"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "3.2.0",
+      "code": "import androidx.compose.runtime.Composable\nimport coil3.compose.AsyncImage\n\n@Composable\nfun Photo(url: String) {\n    AsyncImage(model = url, contentDescription = null)\n}",
+      "requiredArtifactIds": [
+        "compose",
+        "network-ktor3"
+      ]
+    }
+  ],
+  "previews": [
+    {
+      "id": "image-preview",
+      "type": "image",
+      "title": {
+        "en": "Illustrative image card",
+        "fa": "کارت تصویر نمایشی"
+      },
+      "url": "assets/previews/coil.png"
+    }
+  ],
+  "alternatives": [
+    {
+      "name": "Kamel",
+      "url": "https://github.com/Kamel-Media/Kamel",
+      "reason": {
+        "en": "Multiplatform image loading",
+        "fa": "بارگذاری تصویر چندسکویی"
+      }
+    }
+  ],
+  "metadataRepository": "coil-kt/coil"
+}

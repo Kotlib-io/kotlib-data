@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "dataVersion": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "libraryCount": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "files": {
+      "type": "object",
+      "properties": {
+        "catalog": {
+          "const": "catalog.json"
+        },
+        "discover": {
+          "const": "discover.json"
+        }
+      },
+      "required": [
+        "catalog",
+        "discover"
+      ],
+      "additionalProperties": false
+    },
+    "supportedLanguages": {
+      "const": [
+        "en",
+        "fa"
+      ]
+    },
+    "defaultLanguage": {
+      "const": "en"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "dataVersion",
+    "updatedAt",
+    "libraryCount",
+    "files",
+    "supportedLanguages",
+    "defaultLanguage"
+  ],
+  "additionalProperties": false
+}

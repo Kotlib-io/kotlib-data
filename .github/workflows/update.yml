@@ -1,0 +1,12 @@
+name: Scheduled metadata refresh
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  refresh:
+    uses: ./.github/workflows/deploy.yml

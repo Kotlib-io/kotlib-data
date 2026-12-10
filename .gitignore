@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.DS_Store
+metadata-report.json
+# Generated public API (bundled examples included in starter ZIP; rebuild in CI).
+/docs/api/v1/

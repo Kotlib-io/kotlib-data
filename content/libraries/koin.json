@@ -1,0 +1,169 @@
+{
+  "id": "koin",
+  "name": "Koin",
+  "publisher": "InsertKoin",
+  "iconUrl": "assets/logos/koin.png",
+  "summary": {
+    "en": "Pragmatic dependency injection for Kotlin.",
+    "fa": "تزریق وابستگی ساده برای کاتلین."
+  },
+  "categoryIds": [
+    "di"
+  ],
+  "tags": [
+    "di",
+    "injection",
+    "compose",
+    "تزریق وابستگی"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js",
+    "wasm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/InsertKoinIO/koin",
+  "latestStableVersion": "4.0.4",
+  "stars": null,
+  "isOfficial": false,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "di",
+    "injection",
+    "compose",
+    "تزریق وابستگی"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Pragmatic dependency injection for Kotlin.",
+      "fa": "تزریق وابستگی ساده برای کاتلین."
+    },
+    "description": {
+      "en": "Define dependencies in Kotlin modules and resolve them across supported platforms.",
+      "fa": "وابستگی‌ها را در ماژول‌های کاتلین تعریف و در پلتفرم‌های سازگار دریافت کنید."
+    },
+    "features": [
+      {
+        "en": "Kotlin DSL",
+        "fa": "DSL کاتلین"
+      },
+      {
+        "en": "Compose integration",
+        "fa": "یکپارچگی با کامپوز"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/InsertKoinIO/koin",
+    "documentation": "https://insert-koin.io/docs/4.0/",
+    "website": "https://insert-koin.io/",
+    "releases": "https://github.com/InsertKoinIO/koin/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "core",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "koin",
+    "artifacts": [
+      {
+        "id": "core",
+        "name": "koin-core",
+        "groupId": "io.insert-koin",
+        "artifactId": "koin-core",
+        "alias": "koin-core",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "4.0.4"
+        ]
+      },
+      {
+        "id": "compose",
+        "name": "koin-compose",
+        "groupId": "io.insert-koin",
+        "artifactId": "koin-compose",
+        "alias": "koin-compose",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "4.0.4"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Initialize Koin once at application startup.",
+        "fa": "Koin را یک بار هنگام شروع اپ مقداردهی کنید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "4.0.4",
+      "channel": "stable",
+      "releasedAt": null,
+      "releaseNotes": {
+        "en": "Pinned starter version; see upstream release notes.",
+        "fa": "نسخه نمونه ثابت؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/InsertKoinIO/koin/releases"
+    }
+  ],
+  "examples": [
+    {
+      "id": "module",
+      "title": {
+        "en": "Define a dependency",
+        "fa": "تعریف یک وابستگی"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "4.0.4",
+      "code": "import org.koin.dsl.module\n\nclass GreetingService\n\nval appModule = module {\n    single { GreetingService() }\n}",
+      "requiredArtifactIds": [
+        "core"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Kodein-DI",
+      "url": "https://github.com/kosi-libs/Kodein",
+      "reason": {
+        "en": "Kotlin dependency injection",
+        "fa": "تزریق وابستگی کاتلین"
+      }
+    }
+  ],
+  "metadataRepository": "InsertKoinIO/koin"
+}

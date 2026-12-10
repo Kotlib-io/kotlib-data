@@ -1,0 +1,174 @@
+{
+  "id": "room",
+  "name": "Room",
+  "publisher": "AndroidX",
+  "iconUrl": "assets/logos/room.png",
+  "summary": {
+    "en": "SQLite persistence for Kotlin Multiplatform.",
+    "fa": "ذخیره‌سازی SQLite برای کاتلین مولتی‌پلتفرم."
+  },
+  "categoryIds": [
+    "storage"
+  ],
+  "tags": [
+    "database",
+    "sqlite",
+    "room",
+    "ذخیره سازی"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/androidx/androidx",
+  "latestStableVersion": "2.7.2",
+  "stars": null,
+  "isOfficial": true,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "database",
+    "sqlite",
+    "room",
+    "ذخیره سازی"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "SQLite persistence for Kotlin Multiplatform.",
+      "fa": "ذخیره‌سازی SQLite برای کاتلین مولتی‌پلتفرم."
+    },
+    "description": {
+      "en": "Define entities and DAOs with compile-time SQL checks. This starter entry covers the Room 2.x Android, iOS and JVM targets.",
+      "fa": "با Entity و DAO و بررسی SQL در زمان کامپایل کار کنید. این نمونه Room 2.x فقط تارگت‌های اندروید، iOS و JVM را پوشش می‌دهد."
+    },
+    "features": [
+      {
+        "en": "Typed DAOs",
+        "fa": "DAO تایپ‌شده"
+      },
+      {
+        "en": "Observable queries",
+        "fa": "کوئری قابل مشاهده"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/androidx/androidx",
+    "documentation": "https://developer.android.com/kotlin/multiplatform/room",
+    "website": "https://developer.android.com/jetpack/androidx/releases/room",
+    "releases": "https://github.com/androidx/androidx/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "google"
+    ],
+    "defaultArtifactId": "runtime",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "room",
+    "artifacts": [
+      {
+        "id": "runtime",
+        "name": "room-runtime",
+        "groupId": "androidx.room",
+        "artifactId": "room-runtime",
+        "alias": "room-runtime",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm"
+        ],
+        "repository": "google",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.7.2"
+        ]
+      },
+      {
+        "id": "compiler",
+        "name": "room-compiler",
+        "groupId": "androidx.room",
+        "artifactId": "room-compiler",
+        "alias": "room-compiler",
+        "sourceSets": [
+          "androidMain",
+          "iosMain",
+          "jvmMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm"
+        ],
+        "repository": "google",
+        "configuration": "ksp",
+        "availableVersions": [
+          "2.7.2"
+        ]
+      }
+    ],
+    "plugins": [
+      {
+        "id": "androidx.room",
+        "version": "2.7.2"
+      },
+      {
+        "id": "com.google.devtools.ksp",
+        "version": null
+      }
+    ],
+    "configurationSteps": [
+      {
+        "en": "Add a KSP version compatible with your Kotlin toolchain. Configure the Room plugin, schema directory, target-specific KSP configurations, and a compatible SQLite driver (for example sqlite-bundled). Consult the official guide; this entry is not a full Room setup recipe.",
+        "fa": "نسخه KSP سازگار با Kotlin، پلاگین Room، مسیر schema، تنظیمات KSP هر تارگت و درایور SQLite سازگار را اضافه کنید. این نمونه دستور نصب کامل Room نیست."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "2.7.2",
+      "channel": "stable",
+      "releasedAt": null,
+      "releaseNotes": {
+        "en": "Pinned starter version; see upstream release notes.",
+        "fa": "نسخه نمونه ثابت؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/androidx/androidx/releases"
+    }
+  ],
+  "examples": [
+    {
+      "id": "entity",
+      "title": {
+        "en": "Create an entity",
+        "fa": "ساخت Entity"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "2.7.2",
+      "code": "import androidx.room.Entity\nimport androidx.room.PrimaryKey\n\n@Entity\ndata class SavedLibrary(\n    @PrimaryKey val id: String\n)",
+      "requiredArtifactIds": [
+        "runtime"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "SQLDelight",
+      "url": "https://cashapp.github.io/sqldelight/",
+      "reason": {
+        "en": "SQL-first persistence",
+        "fa": "ذخیره‌سازی مبتنی بر SQL"
+      }
+    }
+  ],
+  "metadataRepository": null
+}

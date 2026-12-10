@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ui",
+    "name": {
+      "en": "UI & Compose",
+      "fa": "رابط کاربری و کامپوز"
+    },
+    "icon": "layout",
+    "order": 0
+  },
+  {
+    "id": "networking",
+    "name": {
+      "en": "Networking",
+      "fa": "شبکه"
+    },
+    "icon": "network",
+    "order": 1
+  },
+  {
+    "id": "images",
+    "name": {
+      "en": "Images",
+      "fa": "تصاویر"
+    },
+    "icon": "image",
+    "order": 2
+  },
+  {
+    "id": "di",
+    "name": {
+      "en": "Dependency injection",
+      "fa": "تزریق وابستگی"
+    },
+    "icon": "boxes",
+    "order": 3
+  },
+  {
+    "id": "storage",
+    "name": {
+      "en": "Storage",
+      "fa": "ذخیره‌سازی"
+    },
+    "icon": "database",
+    "order": 4
+  },
+  {
+    "id": "navigation",
+    "name": {
+      "en": "Navigation",
+      "fa": "ناوبری"
+    },
+    "icon": "compass",
+    "order": 5
+  },
+  {
+    "id": "utilities",
+    "name": {
+      "en": "Utilities",
+      "fa": "ابزارها"
+    },
+    "icon": "wrench",
+    "order": 6
+  },
+  {
+    "id": "testing",
+    "name": {
+      "en": "Testing",
+      "fa": "تست"
+    },
+    "icon": "flask",
+    "order": 7
+  }
+]

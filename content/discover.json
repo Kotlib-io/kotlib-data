@@ -1,0 +1,72 @@
+{
+  "sections": [
+    {
+      "id": "compose-spotlight",
+      "type": "spotlight",
+      "title": {
+        "en": "One UI. Every platform.",
+        "fa": "یک رابط. هر پلتفرم."
+      },
+      "subtitle": {
+        "en": "Curated tools for your next project.",
+        "fa": "ابزارهای منتخب برای پروژه بعدی."
+      },
+      "style": "lavender",
+      "libraryIds": [
+        "coil",
+        "koin"
+      ],
+      "action": {
+        "type": "open_collection",
+        "targetId": "compose-essentials"
+      }
+    },
+    {
+      "id": "staff-pick",
+      "type": "featured_library",
+      "title": {
+        "en": "Staff pick",
+        "fa": "انتخاب سردبیر"
+      },
+      "libraryIds": [
+        "ktor"
+      ]
+    },
+    {
+      "id": "community-favorites",
+      "type": "library_list",
+      "title": {
+        "en": "Community favorites",
+        "fa": "محبوب توسعه‌دهندگان"
+      },
+      "libraryIds": [
+        "ktor",
+        "coil",
+        "koin"
+      ]
+    },
+    {
+      "id": "recent-updates",
+      "type": "recently_updated",
+      "title": {
+        "en": "Freshly updated",
+        "fa": "تازه به‌روزشده"
+      },
+      "limit": 4
+    }
+  ],
+  "collections": [
+    {
+      "id": "compose-essentials",
+      "title": {
+        "en": "Compose essentials",
+        "fa": "ضروری‌های کامپوز"
+      },
+      "icon": "layers",
+      "libraryIds": [
+        "coil",
+        "koin"
+      ]
+    }
+  ]
+}

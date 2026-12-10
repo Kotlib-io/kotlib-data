@@ -1,0 +1,223 @@
+{
+  "id": "ktor",
+  "name": "Ktor",
+  "publisher": "JetBrains",
+  "iconUrl": "assets/logos/ktor.png",
+  "summary": {
+    "en": "Asynchronous networking for Kotlin.",
+    "fa": "شبکه ناهمگام برای کاتلین."
+  },
+  "categoryIds": [
+    "networking"
+  ],
+  "tags": [
+    "http",
+    "network",
+    "kmp",
+    "شبکه"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js",
+    "wasm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/ktorio/ktor",
+  "latestStableVersion": "3.1.3",
+  "stars": null,
+  "isOfficial": true,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "http",
+    "network",
+    "kmp",
+    "شبکه"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Asynchronous networking for Kotlin.",
+      "fa": "شبکه ناهمگام برای کاتلین."
+    },
+    "description": {
+      "en": "Build HTTP clients and servers with coroutines. Share client logic across supported Kotlin targets.",
+      "fa": "با کوروتین‌ها کلاینت و سرور HTTP بسازید و منطق کلاینت را میان تارگت‌ها به اشتراک بگذارید."
+    },
+    "features": [
+      {
+        "en": "Coroutine-based API",
+        "fa": "رابط مبتنی بر کوروتین"
+      },
+      {
+        "en": "Pluggable client engines",
+        "fa": "موتورهای شبکه قابل انتخاب"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/ktorio/ktor",
+    "documentation": "https://ktor.io/docs/",
+    "website": "https://ktor.io/",
+    "releases": "https://github.com/ktorio/ktor/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "client-core",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "ktor",
+    "artifacts": [
+      {
+        "id": "client-core",
+        "name": "ktor-client-core",
+        "groupId": "io.ktor",
+        "artifactId": "ktor-client-core",
+        "alias": "ktor-client-core",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "3.1.3"
+        ]
+      },
+      {
+        "id": "client-okhttp",
+        "name": "ktor-client-okhttp",
+        "groupId": "io.ktor",
+        "artifactId": "ktor-client-okhttp",
+        "alias": "ktor-client-okhttp",
+        "sourceSets": [
+          "androidMain",
+          "jvmMain"
+        ],
+        "platforms": [
+          "android",
+          "jvm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "3.1.3"
+        ]
+      },
+      {
+        "id": "client-darwin",
+        "name": "ktor-client-darwin",
+        "groupId": "io.ktor",
+        "artifactId": "ktor-client-darwin",
+        "alias": "ktor-client-darwin",
+        "sourceSets": [
+          "iosMain"
+        ],
+        "platforms": [
+          "ios"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "3.1.3"
+        ]
+      },
+      {
+        "id": "client-js",
+        "name": "ktor-client-js",
+        "groupId": "io.ktor",
+        "artifactId": "ktor-client-js",
+        "alias": "ktor-client-js",
+        "sourceSets": [
+          "jsMain"
+        ],
+        "platforms": [
+          "js"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "3.1.3"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Choose a supported client engine for every target. See official engine documentation for Wasm.",
+        "fa": "برای هر تارگت موتور سازگار انتخاب کنید؛ برای Wasm مستندات رسمی را ببینید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "3.1.3",
+      "channel": "stable",
+      "releasedAt": null,
+      "releaseNotes": {
+        "en": "Pinned starter version; see upstream release notes.",
+        "fa": "نسخه نمونه ثابت؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/ktorio/ktor/releases"
+    }
+  ],
+  "examples": [
+    {
+      "id": "request",
+      "title": {
+        "en": "Basic GET request",
+        "fa": "درخواست GET ساده"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "3.1.3",
+      "code": "import io.ktor.client.*\nimport io.ktor.client.request.*\nimport io.ktor.client.statement.*\n\nsuspend fun fetch(client: HttpClient): String =\n    client.get(\"https://example.com\").bodyAsText()",
+      "requiredArtifactIds": [
+        "client-core"
+      ]
+    }
+  ],
+  "previews": [
+    {
+      "id": "http-response",
+      "type": "mock_response",
+      "title": {
+        "en": "Illustrative response",
+        "fa": "پاسخ نمایشی"
+      },
+      "request": {
+        "method": "GET",
+        "path": "/libraries"
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "name": "Ktor",
+          "multiplatform": true
+        }
+      }
+    }
+  ],
+  "alternatives": [
+    {
+      "name": "OkHttp",
+      "url": "https://square.github.io/okhttp/",
+      "reason": {
+        "en": "Android/JVM HTTP client",
+        "fa": "کلاینت HTTP اندروید و JVM"
+      }
+    }
+  ],
+  "metadataRepository": "ktorio/ktor"
+}
