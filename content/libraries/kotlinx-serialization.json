@@ -1,0 +1,256 @@
+{
+  "id": "kotlinx-serialization",
+  "name": "Kotlinx Serialization",
+  "publisher": "JetBrains",
+  "iconUrl": "assets/logos/kotlinx-serialization.png",
+  "summary": {
+    "en": "Multiplatform serialization for Kotlin.",
+    "fa": "سریال‌سازی داده‌ها برای کاتلین چندپلتفرمی."
+  },
+  "categoryIds": [
+    "serialization"
+  ],
+  "tags": [
+    "serialization",
+    "json",
+    "parser",
+    "سریال‌سازی"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js",
+    "wasm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/Kotlin/kotlinx.serialization",
+  "latestStableVersion": "1.13.0",
+  "stars": null,
+  "isOfficial": true,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "serialization",
+    "deserialization",
+    "json",
+    "protobuf",
+    "cbor",
+    "parser",
+    "سریال‌سازی",
+    "تبدیل داده"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Multiplatform serialization for Kotlin.",
+      "fa": "سریال‌سازی داده‌ها برای کاتلین چندپلتفرمی."
+    },
+    "description": {
+      "en": "Convert Kotlin objects into JSON and other supported data formats using compiler-generated serializers.",
+      "fa": "اشیای کاتلین را با استفاده از سریال‌سازهای تولیدشده توسط کامپایلر به JSON و سایر فرمت‌های پشتیبانی‌شده تبدیل کنید."
+    },
+    "features": [
+      {
+        "en": "JSON encoding and decoding",
+        "fa": "رمزگذاری و رمزگشایی JSON"
+      },
+      {
+        "en": "Compiler-generated serializers",
+        "fa": "سریال‌سازهای تولیدشده توسط کامپایلر"
+      },
+      {
+        "en": "Custom serializers",
+        "fa": "سریال‌سازهای سفارشی"
+      },
+      {
+        "en": "Multiple data formats",
+        "fa": "پشتیبانی از چندین فرمت داده"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/Kotlin/kotlinx.serialization",
+    "documentation": "https://kotlinlang.org/docs/serialization.html",
+    "website": "https://kotlinlang.org/",
+    "releases": "https://github.com/Kotlin/kotlinx.serialization/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "json",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "serialization",
+    "artifacts": [
+      {
+        "id": "core",
+        "name": "kotlinx-serialization-core",
+        "groupId": "org.jetbrains.kotlinx",
+        "artifactId": "kotlinx-serialization-core",
+        "alias": "serialization-core",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.13.0"
+        ]
+      },
+      {
+        "id": "json",
+        "name": "kotlinx-serialization-json",
+        "groupId": "org.jetbrains.kotlinx",
+        "artifactId": "kotlinx-serialization-json",
+        "alias": "serialization-json",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.13.0"
+        ]
+      },
+      {
+        "id": "cbor",
+        "name": "kotlinx-serialization-cbor",
+        "groupId": "org.jetbrains.kotlinx",
+        "artifactId": "kotlinx-serialization-cbor",
+        "alias": "serialization-cbor",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.13.0"
+        ]
+      },
+      {
+        "id": "protobuf",
+        "name": "kotlinx-serialization-protobuf",
+        "groupId": "org.jetbrains.kotlinx",
+        "artifactId": "kotlinx-serialization-protobuf",
+        "alias": "serialization-protobuf",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.13.0"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Apply the org.jetbrains.kotlin.plugin.serialization Gradle plugin using the same version as the Kotlin compiler.",
+        "fa": "پلاگین Gradle با شناسه org.jetbrains.kotlin.plugin.serialization را با نسخه یکسان کامپایلر کاتلین فعال کنید."
+      },
+      {
+        "en": "Add the JSON artifact to the commonMain source set.",
+        "fa": "وابستگی JSON را به سورس‌ست commonMain اضافه کنید."
+      },
+      {
+        "en": "Annotate serializable classes with @Serializable.",
+        "fa": "کلاس‌های قابل سریال‌سازی را با @Serializable مشخص کنید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.13.0",
+      "channel": "stable",
+      "releasedAt": "2026-11-11",
+      "releaseNotes": {
+        "en": "Improved JSON performance and restored previous serializer exception behavior.",
+        "fa": "بهبود عملکرد JSON و بازگرداندن رفتار پیشین مدیریت خطاهای سریال‌ساز."
+      },
+      "releaseUrl": "https://github.com/Kotlin/kotlinx.serialization/releases/tag/v1.13.0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "encode-json",
+      "title": {
+        "en": "Encode an object to JSON",
+        "fa": "تبدیل یک شیء به JSON"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "1.13.0",
+      "code": "import kotlinx.serialization.Serializable\nimport kotlinx.serialization.json.Json\n\n@Serializable\ndata class User(val name: String, val age: Int)\n\nfun encodeUser(): String {\n    val user = User(\"Ali\", 25)\n    return Json.encodeToString(user)\n}",
+      "requiredArtifactIds": [
+        "json"
+      ]
+    },
+    {
+      "id": "decode-json",
+      "title": {
+        "en": "Decode a JSON string",
+        "fa": "تبدیل رشته JSON به شیء"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "1.13.0",
+      "code": "import kotlinx.serialization.Serializable\nimport kotlinx.serialization.json.Json\n\n@Serializable\ndata class Product(val id: Int, val name: String)\n\nfun decodeProduct(): Product {\n    val data = \"\"\"{\"id\":1,\"name\":\"Laptop\"}\"\"\"\n    return Json.decodeFromString<Product>(data)\n}",
+      "requiredArtifactIds": [
+        "json"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Moshi",
+      "url": "https://github.com/square/moshi",
+      "reason": {
+        "en": "JSON serialization for Android and JVM",
+        "fa": "سریال‌سازی JSON برای اندروید و JVM"
+      }
+    },
+    {
+      "name": "Gson",
+      "url": "https://github.com/google/gson",
+      "reason": {
+        "en": "JSON serialization for Java and JVM",
+        "fa": "سریال‌سازی JSON برای جاوا و JVM"
+      }
+    }
+  ],
+  "metadataRepository": "Kotlin/kotlinx.serialization"
+}

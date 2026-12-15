@@ -1,0 +1,180 @@
+{
+  "id": "kamel",
+  "name": "Kamel",
+  "publisher": "Kamel Media",
+  "iconUrl": "assets/logos/kamel.png",
+  "summary": {
+    "en": "Asynchronous media loading for Compose Multiplatform.",
+    "fa": "بارگذاری ناهمگام رسانه برای کامپوز چندپلتفرمی."
+  },
+  "categoryIds": [
+    "image-loading"
+  ],
+  "tags": [
+    "image",
+    "media",
+    "compose",
+    "cache",
+    "بارگذاری تصویر"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js",
+    "wasm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/Kamel-Media/Kamel",
+  "latestStableVersion": "1.0.9",
+  "stars": null,
+  "isOfficial": false,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "kamel",
+    "image",
+    "media",
+    "compose",
+    "cache",
+    "بارگذاری تصویر"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Asynchronous media loading for Compose Multiplatform.",
+      "fa": "بارگذاری ناهمگام رسانه برای کامپوز چندپلتفرمی."
+    },
+    "description": {
+      "en": "Load and cache images with configurable fetchers and decoders in shared Compose UI.",
+      "fa": "تصاویر را با دریافت‌کننده‌ها و رمزگشاهای قابل تنظیم در رابط مشترک کامپوز بارگذاری و کش کنید."
+    },
+    "features": [
+      {
+        "en": "Async image loading",
+        "fa": "بارگذاری ناهمگام تصویر"
+      },
+      {
+        "en": "Configurable decoders",
+        "fa": "رمزگشاهای قابل تنظیم"
+      },
+      {
+        "en": "Caching",
+        "fa": "کش"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/Kamel-Media/Kamel",
+    "documentation": "https://github.com/Kamel-Media/Kamel#readme",
+    "website": "https://github.com/Kamel-Media/Kamel",
+    "releases": "https://github.com/Kamel-Media/Kamel/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "default",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "kamel",
+    "artifacts": [
+      {
+        "id": "default",
+        "name": "kamel-image-default",
+        "groupId": "media.kamel",
+        "artifactId": "kamel-image-default",
+        "alias": "kamel-image-default",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.0.9"
+        ]
+      },
+      {
+        "id": "image",
+        "name": "kamel-image",
+        "groupId": "media.kamel",
+        "artifactId": "kamel-image",
+        "alias": "kamel-image",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.0.9"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Enable Compose Multiplatform and add the default image bundle, or configure the smaller image module with fetchers and decoders.",
+        "fa": "کامپوز چندپلتفرمی را فعال و بسته پیش‌فرض تصویر را اضافه کنید یا ماژول کوچک‌تر را با دریافت‌کننده و رمزگشا تنظیم کنید."
+      },
+      {
+        "en": "Configure a compatible HTTP client engine if required by the target and add Android INTERNET permission for remote images.",
+        "fa": "در صورت نیاز موتور HTTP سازگار با تارگت را تنظیم و برای تصاویر اینترنتی مجوز INTERNET اندروید را اضافه کنید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.0.9",
+      "channel": "stable",
+      "releasedAt": null,
+      "releaseNotes": {
+        "en": "Stable release; see upstream release notes.",
+        "fa": "نسخه پایدار؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/Kamel-Media/Kamel/releases/tag/v1.0.9"
+    }
+  ],
+  "examples": [
+    {
+      "id": "image",
+      "title": {
+        "en": "Display a remote image",
+        "fa": "نمایش تصویر اینترنتی"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "1.0.9",
+      "code": "import androidx.compose.runtime.Composable\nimport io.kamel.image.KamelImage\nimport io.kamel.image.asyncPainterResource\n\n@Composable\nfun RemoteImage(url: String) {\n    KamelImage(\n        resource = { asyncPainterResource(url) },\n        contentDescription = \"Remote image\"\n    )\n}",
+      "requiredArtifactIds": [
+        "default"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Coil",
+      "url": "https://github.com/coil-kt/coil",
+      "reason": {
+        "en": "Compose image loading",
+        "fa": "بارگذاری تصویر کامپوز"
+      }
+    }
+  ],
+  "metadataRepository": "Kamel-Media/Kamel"
+}

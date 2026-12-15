@@ -1,0 +1,212 @@
+{
+  "id": "voyager",
+  "name": "Voyager",
+  "publisher": "Adriel Café",
+  "iconUrl": "assets/logos/voyager.png",
+  "summary": {
+    "en": "Screen-based navigation for Compose Multiplatform.",
+    "fa": "مسیریابی مبتنی بر صفحه برای کامپوز چندپلتفرمی."
+  },
+  "categoryIds": [
+    "navigation"
+  ],
+  "tags": [
+    "navigation",
+    "compose",
+    "screen",
+    "مسیریابی"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/adrielcafe/voyager",
+  "latestStableVersion": "1.0.1",
+  "stars": null,
+  "isOfficial": false,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "voyager",
+    "navigation",
+    "compose",
+    "screen",
+    "مسیریابی"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Screen-based navigation for Compose Multiplatform.",
+      "fa": "مسیریابی مبتنی بر صفحه برای کامپوز چندپلتفرمی."
+    },
+    "description": {
+      "en": "Navigate between Compose screens with stack-based navigators, tabs and screen models.",
+      "fa": "با مسیریاب پشته‌ای، تب‌ها و مدل‌های صفحه میان صفحات کامپوز جابه‌جا شوید."
+    },
+    "features": [
+      {
+        "en": "Stack navigation",
+        "fa": "مسیریابی پشته‌ای"
+      },
+      {
+        "en": "Tab navigation",
+        "fa": "مسیریابی تب‌ها"
+      },
+      {
+        "en": "ScreenModel support",
+        "fa": "پشتیبانی ScreenModel"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/adrielcafe/voyager",
+    "documentation": "https://voyager.adriel.cafe/",
+    "website": "https://voyager.adriel.cafe/",
+    "releases": "https://github.com/adrielcafe/voyager/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "navigator",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "voyager",
+    "artifacts": [
+      {
+        "id": "navigator",
+        "name": "voyager-navigator",
+        "groupId": "cafe.adriel.voyager",
+        "artifactId": "voyager-navigator",
+        "alias": "voyager-navigator",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.0.1"
+        ]
+      },
+      {
+        "id": "screenmodel",
+        "name": "voyager-screenmodel",
+        "groupId": "cafe.adriel.voyager",
+        "artifactId": "voyager-screenmodel",
+        "alias": "voyager-screenmodel",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.0.1"
+        ]
+      },
+      {
+        "id": "tab-navigator",
+        "name": "voyager-tab-navigator",
+        "groupId": "cafe.adriel.voyager",
+        "artifactId": "voyager-tab-navigator",
+        "alias": "voyager-tab-navigator",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.0.1"
+        ]
+      },
+      {
+        "id": "transitions",
+        "name": "voyager-transitions",
+        "groupId": "cafe.adriel.voyager",
+        "artifactId": "voyager-transitions",
+        "alias": "voyager-transitions",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.0.1"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Enable Compose Multiplatform and install the navigator in a root composable.",
+        "fa": "کامپوز چندپلتفرمی را فعال کنید و Navigator را در کامپوزبل ریشه قرار دهید."
+      },
+      {
+        "en": "Use only targets supported by the stable artifact; newer pre-release versions have different target coverage.",
+        "fa": "فقط از تارگت‌های پشتیبانی‌شده در نسخه پایدار استفاده کنید؛ نسخه‌های آزمایشی جدید ممکن است پوشش متفاوتی داشته باشند."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.0.1",
+      "channel": "stable",
+      "releasedAt": null,
+      "releaseNotes": {
+        "en": "Stable release; see upstream release notes.",
+        "fa": "نسخه پایدار؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/adrielcafe/voyager/releases/tag/1.0.1"
+    }
+  ],
+  "examples": [
+    {
+      "id": "navigator",
+      "title": {
+        "en": "Create a root navigator",
+        "fa": "ایجاد مسیریاب ریشه"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "1.0.1",
+      "code": "import androidx.compose.runtime.Composable\nimport cafe.adriel.voyager.core.screen.Screen\nimport cafe.adriel.voyager.navigator.Navigator\n\nclass HomeScreen : Screen {\n    @Composable\n    override fun Content() { }\n}\n\n@Composable\nfun App() {\n    Navigator(HomeScreen())\n}",
+      "requiredArtifactIds": [
+        "navigator"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Decompose",
+      "url": "https://github.com/arkivanov/Decompose",
+      "reason": {
+        "en": "Component-based navigation",
+        "fa": "مسیریابی مبتنی بر کامپوننت"
+      }
+    }
+  ],
+  "metadataRepository": "adrielcafe/voyager"
+}

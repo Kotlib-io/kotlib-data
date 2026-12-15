@@ -1,0 +1,152 @@
+{
+  "id": "kermit",
+  "name": "Kermit",
+  "publisher": "Touchlab",
+  "iconUrl": "assets/logos/kermit.png",
+  "summary": {
+    "en": "Multiplatform logging for Kotlin.",
+    "fa": "ثبت لاگ چندپلتفرمی برای کاتلین."
+  },
+  "categoryIds": [
+    "logging"
+  ],
+  "tags": [
+    "logging",
+    "log",
+    "debug",
+    "لاگ"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js",
+    "wasm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/touchlab/Kermit",
+  "latestStableVersion": "2.2.1",
+  "stars": null,
+  "isOfficial": false,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "kermit",
+    "logging",
+    "log",
+    "debug",
+    "لاگ"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Multiplatform logging for Kotlin.",
+      "fa": "ثبت لاگ چندپلتفرمی برای کاتلین."
+    },
+    "description": {
+      "en": "Use shared logging APIs with configurable severity, tags and platform log writers.",
+      "fa": "از API مشترک ثبت لاگ با سطح اهمیت، تگ و نویسنده‌های قابل تنظیم استفاده کنید."
+    },
+    "features": [
+      {
+        "en": "Log severity levels",
+        "fa": "سطوح اهمیت لاگ"
+      },
+      {
+        "en": "Custom log writers",
+        "fa": "نویسنده‌های سفارشی لاگ"
+      },
+      {
+        "en": "Tagged logging",
+        "fa": "ثبت لاگ با تگ"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/touchlab/Kermit",
+    "documentation": "https://kermit.touchlab.co/",
+    "website": "https://kermit.touchlab.co/",
+    "releases": "https://github.com/touchlab/Kermit/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "core",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "kermit",
+    "artifacts": [
+      {
+        "id": "core",
+        "name": "kermit",
+        "groupId": "co.touchlab",
+        "artifactId": "kermit",
+        "alias": "kermit",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.2.1"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Add Kermit to commonMain; customize log writers and minimum severity at startup if needed.",
+        "fa": "Kermit را به commonMain اضافه کنید و در صورت نیاز نویسنده‌ها و حداقل سطح لاگ را هنگام شروع تنظیم کنید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "2.2.1",
+      "channel": "stable",
+      "releasedAt": null,
+      "releaseNotes": {
+        "en": "Stable release; see upstream release notes.",
+        "fa": "نسخه پایدار؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/touchlab/Kermit/releases/tag/2.2.1"
+    }
+  ],
+  "examples": [
+    {
+      "id": "log",
+      "title": {
+        "en": "Write a tagged log",
+        "fa": "ثبت لاگ با تگ"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "2.2.1",
+      "code": "import co.touchlab.kermit.Logger\n\nfun logStartup() {\n    Logger.i(tag = \"App\") { \"Application started\" }\n}",
+      "requiredArtifactIds": [
+        "core"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Napier",
+      "url": "https://github.com/AAkira/Napier",
+      "reason": {
+        "en": "Multiplatform logging",
+        "fa": "ثبت لاگ چندپلتفرمی"
+      }
+    }
+  ],
+  "metadataRepository": "touchlab/Kermit"
+}

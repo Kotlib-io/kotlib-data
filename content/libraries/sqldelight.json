@@ -1,0 +1,251 @@
+{
+  "id": "sqldelight",
+  "name": "SQLDelight",
+  "publisher": "SQLDelight Contributors",
+  "iconUrl": "assets/logos/sqldelight.png",
+  "summary": {
+    "en": "Generate type-safe Kotlin APIs from SQL.",
+    "fa": "تولید API نوع‌امن کاتلین از SQL."
+  },
+  "categoryIds": [
+    "database"
+  ],
+  "tags": [
+    "sql",
+    "sqlite",
+    "database",
+    "پایگاه داده"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/sqldelight/sqldelight",
+  "latestStableVersion": "2.4.1",
+  "stars": null,
+  "isOfficial": false,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "sqldelight",
+    "sql",
+    "sqlite",
+    "database",
+    "پایگاه داده"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Generate type-safe Kotlin APIs from SQL.",
+      "fa": "تولید API نوع‌امن کاتلین از SQL."
+    },
+    "description": {
+      "en": "Write SQL schema and queries in .sq files and generate Kotlin database APIs with platform-specific drivers.",
+      "fa": "ساختار و کوئری‌های SQL را در فایل‌های .sq بنویسید و API کاتلین را با درایورهای مخصوص پلتفرم تولید کنید."
+    },
+    "features": [
+      {
+        "en": "SQL-first schema",
+        "fa": "ساختار مبتنی بر SQL"
+      },
+      {
+        "en": "Generated Kotlin APIs",
+        "fa": "API تولیدشده کاتلین"
+      },
+      {
+        "en": "Coroutines extensions",
+        "fa": "افزونه‌های کوروتین"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/sqldelight/sqldelight",
+    "documentation": "https://sqldelight.github.io/sqldelight/latest/",
+    "website": "https://sqldelight.github.io/sqldelight/",
+    "releases": "https://github.com/sqldelight/sqldelight/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "runtime",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "sqldelight",
+    "artifacts": [
+      {
+        "id": "runtime",
+        "name": "runtime",
+        "groupId": "app.cash.sqldelight",
+        "artifactId": "runtime",
+        "alias": "runtime",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.4.1"
+        ]
+      },
+      {
+        "id": "coroutines",
+        "name": "coroutines-extensions",
+        "groupId": "app.cash.sqldelight",
+        "artifactId": "coroutines-extensions",
+        "alias": "coroutines-extensions",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.4.1"
+        ]
+      },
+      {
+        "id": "android-driver",
+        "name": "android-driver",
+        "groupId": "app.cash.sqldelight",
+        "artifactId": "android-driver",
+        "alias": "android-driver",
+        "sourceSets": [
+          "androidMain"
+        ],
+        "platforms": [
+          "android"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.4.1"
+        ]
+      },
+      {
+        "id": "native-driver",
+        "name": "native-driver",
+        "groupId": "app.cash.sqldelight",
+        "artifactId": "native-driver",
+        "alias": "native-driver",
+        "sourceSets": [
+          "iosMain"
+        ],
+        "platforms": [
+          "ios"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.4.1"
+        ]
+      },
+      {
+        "id": "sqlite-driver",
+        "name": "sqlite-driver",
+        "groupId": "app.cash.sqldelight",
+        "artifactId": "sqlite-driver",
+        "alias": "sqlite-driver",
+        "sourceSets": [
+          "jvmMain"
+        ],
+        "platforms": [
+          "jvm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.4.1"
+        ]
+      },
+      {
+        "id": "web-worker-driver",
+        "name": "web-worker-driver",
+        "groupId": "app.cash.sqldelight",
+        "artifactId": "web-worker-driver",
+        "alias": "web-worker-driver",
+        "sourceSets": [
+          "jsMain"
+        ],
+        "platforms": [
+          "js"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.4.1"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Apply the app.cash.sqldelight Gradle plugin at the library version.",
+        "fa": "پلاگین Gradle با شناسه app.cash.sqldelight را با نسخه کتابخانه فعال کنید."
+      },
+      {
+        "en": "Configure a database name and packageName in the sqldelight Gradle block and create .sq files in commonMain/sqldelight.",
+        "fa": "نام پایگاه داده و packageName را در بلوک Gradle تنظیم و فایل‌های .sq را در commonMain/sqldelight ایجاد کنید."
+      },
+      {
+        "en": "Provide the SQL driver on each platform; configure asynchronous generation and a worker for the JS driver.",
+        "fa": "درایور SQL هر پلتفرم را فراهم کنید؛ برای درایور JS تولید ناهمگام و worker را تنظیم کنید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "2.4.1",
+      "channel": "stable",
+      "releasedAt": "2026-10-06",
+      "releaseNotes": {
+        "en": "Stable release; see upstream release notes.",
+        "fa": "نسخه پایدار؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/sqldelight/sqldelight/releases/tag/2.4.1"
+    }
+  ],
+  "examples": [
+    {
+      "id": "sql-driver",
+      "title": {
+        "en": "Execute SQL using a driver",
+        "fa": "اجرای SQL با درایور"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "2.4.1",
+      "code": "import app.cash.sqldelight.db.SqlDriver\n\nfun createNotes(driver: SqlDriver) {\n    driver.execute(null, \"CREATE TABLE IF NOT EXISTS notes (id INTEGER PRIMARY KEY, text TEXT NOT NULL)\", 0)\n}",
+      "requiredArtifactIds": [
+        "runtime"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Room",
+      "url": "https://developer.android.com/kotlin/multiplatform/room",
+      "reason": {
+        "en": "Annotation-based SQLite persistence",
+        "fa": "ذخیره‌سازی SQLite مبتنی بر annotation"
+      }
+    }
+  ],
+  "metadataRepository": "sqldelight/sqldelight"
+}

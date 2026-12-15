@@ -1,0 +1,180 @@
+{
+  "id": "decompose",
+  "name": "Decompose",
+  "publisher": "Arkadii Ivanov",
+  "iconUrl": "assets/logos/decompose.png",
+  "summary": {
+    "en": "Lifecycle-aware components and navigation for Kotlin.",
+    "fa": "کامپوننت‌ها و مسیریابی سازگار با چرخه حیات برای کاتلین."
+  },
+  "categoryIds": [
+    "navigation"
+  ],
+  "tags": [
+    "navigation",
+    "architecture",
+    "component",
+    "lifecycle",
+    "مسیریابی"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js",
+    "wasm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/arkivanov/Decompose",
+  "latestStableVersion": "3.7.0",
+  "stars": null,
+  "isOfficial": false,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "decompose",
+    "navigation",
+    "architecture",
+    "component",
+    "lifecycle",
+    "مسیریابی"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Lifecycle-aware components and navigation for Kotlin.",
+      "fa": "کامپوننت‌ها و مسیریابی سازگار با چرخه حیات برای کاتلین."
+    },
+    "description": {
+      "en": "Build reusable components with lifecycle, state and navigation independent of the UI framework.",
+      "fa": "کامپوننت‌های قابل استفاده مجدد با چرخه حیات، وضعیت و مسیریابی مستقل از فریم‌ورک رابط کاربری بسازید."
+    },
+    "features": [
+      {
+        "en": "Component lifecycle",
+        "fa": "چرخه حیات کامپوننت"
+      },
+      {
+        "en": "Child stack navigation",
+        "fa": "مسیریابی پشته فرزندان"
+      },
+      {
+        "en": "Compose extensions",
+        "fa": "افزونه‌های کامپوز"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/arkivanov/Decompose",
+    "documentation": "https://arkivanov.github.io/Decompose/",
+    "website": "https://arkivanov.github.io/Decompose/",
+    "releases": "https://github.com/arkivanov/Decompose/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "core",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "decompose",
+    "artifacts": [
+      {
+        "id": "core",
+        "name": "decompose",
+        "groupId": "com.arkivanov.decompose",
+        "artifactId": "decompose",
+        "alias": "decompose",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "3.7.0"
+        ]
+      },
+      {
+        "id": "compose",
+        "name": "extensions-compose",
+        "groupId": "com.arkivanov.decompose",
+        "artifactId": "extensions-compose",
+        "alias": "extensions-compose",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "3.7.0"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Create a root ComponentContext on each platform using an appropriate lifecycle.",
+        "fa": "در هر پلتفرم ComponentContext ریشه را با چرخه حیات مناسب ایجاد کنید."
+      },
+      {
+        "en": "Use extensions-compose for Compose UI and configure serialization when saving serializable navigation state.",
+        "fa": "برای رابط کامپوز از extensions-compose استفاده کنید و برای ذخیره وضعیت مسیریابی قابل سریال‌سازی، سریال‌سازی را تنظیم کنید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "3.7.0",
+      "channel": "stable",
+      "releasedAt": "2026-12-11",
+      "releaseNotes": {
+        "en": "Stable release; see upstream release notes.",
+        "fa": "نسخه پایدار؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/arkivanov/Decompose/releases/tag/3.7.0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "component",
+      "title": {
+        "en": "Define a component",
+        "fa": "تعریف کامپوننت"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "3.7.0",
+      "code": "import com.arkivanov.decompose.ComponentContext\n\nclass RootComponent(\n    componentContext: ComponentContext\n) : ComponentContext by componentContext {\n    fun greeting(): String = \"Hello Decompose\"\n}",
+      "requiredArtifactIds": [
+        "core"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Voyager",
+      "url": "https://github.com/adrielcafe/voyager",
+      "reason": {
+        "en": "Compose screen navigation",
+        "fa": "مسیریابی صفحات کامپوز"
+      }
+    }
+  ],
+  "metadataRepository": "arkivanov/Decompose"
+}

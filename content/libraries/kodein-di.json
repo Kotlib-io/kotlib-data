@@ -1,0 +1,156 @@
+{
+  "id": "kodein-di",
+  "name": "Kodein-DI",
+  "publisher": "KOSI",
+  "iconUrl": "assets/logos/kodein-di.png",
+  "summary": {
+    "en": "Kotlin dependency injection and retrieval.",
+    "fa": "تزریق و دریافت وابستگی در کاتلین."
+  },
+  "categoryIds": [
+    "di"
+  ],
+  "tags": [
+    "di",
+    "injection",
+    "dependency",
+    "تزریق وابستگی"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js",
+    "wasm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/kosi-libs/Kodein",
+  "latestStableVersion": "7.33.0",
+  "stars": null,
+  "isOfficial": false,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "kodein-di",
+    "di",
+    "injection",
+    "dependency",
+    "تزریق وابستگی"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Kotlin dependency injection and retrieval.",
+      "fa": "تزریق و دریافت وابستگی در کاتلین."
+    },
+    "description": {
+      "en": "Register bindings in a DI container and retrieve dependencies with typed APIs. The project is in maintenance mode and no longer adds features.",
+      "fa": "وابستگی‌ها را در کانتینر DI ثبت و با API نوع‌دار دریافت کنید. پروژه در حالت نگهداری است و قابلیت جدید اضافه نمی‌کند."
+    },
+    "features": [
+      {
+        "en": "Type-safe bindings",
+        "fa": "اتصال وابستگی نوع‌امن"
+      },
+      {
+        "en": "Singleton and provider bindings",
+        "fa": "اتصال Singleton و Provider"
+      },
+      {
+        "en": "Lazy retrieval",
+        "fa": "دریافت تنبل وابستگی"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/kosi-libs/Kodein",
+    "documentation": "https://kosi-libs.org/kodein/",
+    "website": "https://kosi-libs.org/kodein/",
+    "releases": "https://github.com/kosi-libs/Kodein/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "core",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "kodein-di",
+    "artifacts": [
+      {
+        "id": "core",
+        "name": "kodein-di",
+        "groupId": "org.kodein.di",
+        "artifactId": "kodein-di",
+        "alias": "kodein-di",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "7.33.0"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Create a DI container and register bindings.",
+        "fa": "کانتینر DI ایجاد و وابستگی‌ها را ثبت کنید."
+      },
+      {
+        "en": "Review the upstream maintenance notice before adopting this library for a new project.",
+        "fa": "پیش از استفاده در پروژه جدید، اطلاعیه نگهداری مخزن رسمی را بررسی کنید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "7.33.0",
+      "channel": "stable",
+      "releasedAt": null,
+      "releaseNotes": {
+        "en": "Stable release; see upstream release notes.",
+        "fa": "نسخه پایدار؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/kosi-libs/Kodein/releases/tag/7.33.0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "binding",
+      "title": {
+        "en": "Bind and retrieve a singleton",
+        "fa": "ثبت و دریافت یک Singleton"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "7.33.0",
+      "code": "import org.kodein.di.DI\nimport org.kodein.di.bindSingleton\nimport org.kodein.di.instance\n\nclass GreetingService\n\nval di = DI {\n    bindSingleton { GreetingService() }\n}\nval service: GreetingService by di.instance()",
+      "requiredArtifactIds": [
+        "core"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Koin",
+      "url": "https://github.com/InsertKoinIO/koin",
+      "reason": {
+        "en": "Kotlin dependency injection",
+        "fa": "تزریق وابستگی کاتلین"
+      }
+    }
+  ],
+  "metadataRepository": "kosi-libs/Kodein"
+}

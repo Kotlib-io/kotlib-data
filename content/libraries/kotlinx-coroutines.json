@@ -1,0 +1,218 @@
+{
+  "id": "kotlinx-coroutines",
+  "name": "Kotlinx Coroutines",
+  "publisher": "JetBrains",
+  "iconUrl": "assets/logos/kotlinx-coroutines.png",
+  "summary": {
+    "en": "Asynchronous programming and concurrency for Kotlin.",
+    "fa": "برنامه‌نویسی ناهمگام و مدیریت هم‌زمانی در کاتلین."
+  },
+  "categoryIds": [
+    "concurrency"
+  ],
+  "tags": [
+    "coroutines",
+    "async",
+    "flow",
+    "هم‌زمانی"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js",
+    "wasm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/Kotlin/kotlinx.coroutines",
+  "latestStableVersion": "1.11.0",
+  "stars": null,
+  "isOfficial": true,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "coroutines",
+    "async",
+    "flow",
+    "stateflow",
+    "sharedflow",
+    "concurrency",
+    "هم‌زمانی",
+    "ناهمگام"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Asynchronous programming and concurrency for Kotlin.",
+      "fa": "برنامه‌نویسی ناهمگام و مدیریت هم‌زمانی در کاتلین."
+    },
+    "description": {
+      "en": "Manage asynchronous tasks, structured concurrency and reactive data streams across Kotlin platforms.",
+      "fa": "عملیات ناهمگام، هم‌زمانی ساختاریافته و جریان‌های واکنشی داده را در پلتفرم‌های کاتلین مدیریت کنید."
+    },
+    "features": [
+      {
+        "en": "Structured concurrency",
+        "fa": "هم‌زمانی ساختاریافته"
+      },
+      {
+        "en": "Flow, StateFlow and SharedFlow",
+        "fa": "جریان‌های Flow، StateFlow و SharedFlow"
+      },
+      {
+        "en": "Coroutine cancellation",
+        "fa": "لغو عملیات کوروتین"
+      },
+      {
+        "en": "Multiplatform support",
+        "fa": "پشتیبانی چندپلتفرمی"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/Kotlin/kotlinx.coroutines",
+    "documentation": "https://kotlinlang.org/docs/coroutines-overview.html",
+    "website": "https://kotlinlang.org/",
+    "releases": "https://github.com/Kotlin/kotlinx.coroutines/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "core",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "coroutines",
+    "artifacts": [
+      {
+        "id": "core",
+        "name": "kotlinx-coroutines-core",
+        "groupId": "org.jetbrains.kotlinx",
+        "artifactId": "kotlinx-coroutines-core",
+        "alias": "coroutines-core",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.11.0"
+        ]
+      },
+      {
+        "id": "android",
+        "name": "kotlinx-coroutines-android",
+        "groupId": "org.jetbrains.kotlinx",
+        "artifactId": "kotlinx-coroutines-android",
+        "alias": "coroutines-android",
+        "sourceSets": [
+          "androidMain"
+        ],
+        "platforms": [
+          "android"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.11.0"
+        ]
+      },
+      {
+        "id": "test",
+        "name": "kotlinx-coroutines-test",
+        "groupId": "org.jetbrains.kotlinx",
+        "artifactId": "kotlinx-coroutines-test",
+        "alias": "coroutines-test",
+        "sourceSets": [
+          "commonTest"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "1.11.0"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Add the core artifact to the commonMain source set.",
+        "fa": "وابستگی core را به سورس‌ست commonMain اضافه کنید."
+      },
+      {
+        "en": "Use a lifecycle-aware CoroutineScope where appropriate.",
+        "fa": "در صورت نیاز از CoroutineScope سازگار با چرخه حیات استفاده کنید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.11.0",
+      "channel": "stable",
+      "releasedAt": "2026-05-08",
+      "releaseNotes": {
+        "en": "New Flow APIs, documentation improvements and concurrency fixes.",
+        "fa": "APIهای جدید Flow، بهبود مستندات و رفع مشکلات هم‌زمانی."
+      },
+      "releaseUrl": "https://github.com/Kotlin/kotlinx.coroutines/releases/tag/1.11.0"
+    }
+  ],
+  "examples": [
+    {
+      "id": "async-task",
+      "title": {
+        "en": "Run an asynchronous task",
+        "fa": "اجرای یک عملیات ناهمگام"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "1.11.0",
+      "code": "import kotlinx.coroutines.delay\n\nsuspend fun fetchMessage(): String {\n    delay(1000)\n    return \"Hello Kotlin!\"\n}",
+      "requiredArtifactIds": [
+        "core"
+      ]
+    },
+    {
+      "id": "state-flow",
+      "title": {
+        "en": "Create a StateFlow",
+        "fa": "ایجاد یک StateFlow"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "1.11.0",
+      "code": "import kotlinx.coroutines.flow.MutableStateFlow\nimport kotlinx.coroutines.flow.asStateFlow\n\nclass Counter {\n    private val _count = MutableStateFlow(0)\n    val count = _count.asStateFlow()\n\n    fun increment() {\n        _count.value += 1\n    }\n}",
+      "requiredArtifactIds": [
+        "core"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Reaktive",
+      "url": "https://github.com/badoo/Reaktive",
+      "reason": {
+        "en": "Reactive programming for Kotlin Multiplatform",
+        "fa": "برنامه‌نویسی واکنشی برای کاتلین چندپلتفرمی"
+      }
+    }
+  ],
+  "metadataRepository": "Kotlin/kotlinx.coroutines"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "napier",
+  "name": "Napier",
+  "publisher": "AAkira",
+  "iconUrl": "assets/logos/napier.png",
+  "summary": {
+    "en": "Simple logging for Kotlin Multiplatform.",
+    "fa": "ثبت لاگ ساده برای کاتلین چندپلتفرمی."
+  },
+  "categoryIds": [
+    "logging"
+  ],
+  "tags": [
+    "logging",
+    "debug",
+    "antilog",
+    "لاگ"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/AAkira/Napier",
+  "latestStableVersion": "2.7.1",
+  "stars": null,
+  "isOfficial": false,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "napier",
+    "logging",
+    "debug",
+    "antilog",
+    "لاگ"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Simple logging for Kotlin Multiplatform.",
+      "fa": "ثبت لاگ ساده برای کاتلین چندپلتفرمی."
+    },
+    "description": {
+      "en": "Write shared debug and error logs using configurable Antilog implementations.",
+      "fa": "با پیاده‌سازی‌های قابل تنظیم Antilog، لاگ‌های اشکال‌زدایی و خطا را در کد مشترک ثبت کنید."
+    },
+    "features": [
+      {
+        "en": "Tagged logging",
+        "fa": "لاگ با تگ"
+      },
+      {
+        "en": "Custom Antilog",
+        "fa": "Antilog سفارشی"
+      },
+      {
+        "en": "Exception logging",
+        "fa": "ثبت خطا"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/AAkira/Napier",
+    "documentation": "https://github.com/AAkira/Napier#readme",
+    "website": "https://github.com/AAkira/Napier",
+    "releases": "https://github.com/AAkira/Napier/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "core",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "napier",
+    "artifacts": [
+      {
+        "id": "core",
+        "name": "napier",
+        "groupId": "io.github.aakira",
+        "artifactId": "napier",
+        "alias": "napier",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.7.1"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Initialize Napier with DebugAntilog in debug builds or provide a custom Antilog for production.",
+        "fa": "Napier را در نسخه اشکال‌زدایی با DebugAntilog یا در نسخه انتشار با Antilog سفارشی مقداردهی کنید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "2.7.1",
+      "channel": "stable",
+      "releasedAt": null,
+      "releaseNotes": {
+        "en": "Stable release; see upstream release notes.",
+        "fa": "نسخه پایدار؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/AAkira/Napier/releases/tag/2.7.1"
+    }
+  ],
+  "examples": [
+    {
+      "id": "debug-log",
+      "title": {
+        "en": "Initialize and log",
+        "fa": "مقداردهی و ثبت لاگ"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "2.7.1",
+      "code": "import io.github.aakira.napier.DebugAntilog\nimport io.github.aakira.napier.Napier\n\nfun initLogging() {\n    Napier.base(DebugAntilog())\n    Napier.d(\"Application started\", tag = \"App\")\n}",
+      "requiredArtifactIds": [
+        "core"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Kermit",
+      "url": "https://github.com/touchlab/Kermit",
+      "reason": {
+        "en": "Configurable multiplatform logging",
+        "fa": "ثبت لاگ چندپلتفرمی قابل تنظیم"
+      }
+    }
+  ],
+  "metadataRepository": "AAkira/Napier"
+}

@@ -1,0 +1,159 @@
+{
+  "id": "compose-navigation",
+  "name": "Compose Navigation",
+  "publisher": "JetBrains / Google",
+  "iconUrl": "assets/logos/compose-navigation.png",
+  "summary": {
+    "en": "Navigation for Compose Multiplatform.",
+    "fa": "مسیریابی برای کامپوز چندپلتفرمی."
+  },
+  "categoryIds": [
+    "navigation"
+  ],
+  "tags": [
+    "navigation",
+    "compose",
+    "navhost",
+    "routing",
+    "مسیریابی"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js",
+    "wasm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/JetBrains/compose-multiplatform-core",
+  "latestStableVersion": "2.10.0",
+  "stars": null,
+  "isOfficial": true,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "compose-navigation",
+    "compose navigation",
+    "navigation",
+    "compose",
+    "navhost",
+    "routing",
+    "مسیریابی"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Navigation for Compose Multiplatform.",
+      "fa": "مسیریابی برای کامپوز چندپلتفرمی."
+    },
+    "description": {
+      "en": "Define navigation graphs and destinations in shared Compose UI using the multiplatform AndroidX Navigation API.",
+      "fa": "گراف مسیریابی و مقصدها را در رابط مشترک کامپوز با API چندپلتفرمی AndroidX Navigation تعریف کنید."
+    },
+    "features": [
+      {
+        "en": "Navigation graphs",
+        "fa": "گراف مسیریابی"
+      },
+      {
+        "en": "Back stack management",
+        "fa": "مدیریت پشته بازگشت"
+      },
+      {
+        "en": "Type-safe routes",
+        "fa": "مسیرهای نوع‌امن"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/JetBrains/compose-multiplatform-core",
+    "documentation": "https://kotlinlang.org/docs/multiplatform/compose-navigation.html",
+    "website": "https://www.jetbrains.com/compose-multiplatform/",
+    "releases": "https://github.com/JetBrains/compose-multiplatform/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "compose",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "compose-navigation",
+    "artifacts": [
+      {
+        "id": "compose",
+        "name": "navigation-compose",
+        "groupId": "org.jetbrains.androidx.navigation",
+        "artifactId": "navigation-compose",
+        "alias": "navigation-compose",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.10.0"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Enable Compose Multiplatform and add navigation-compose to commonMain.",
+        "fa": "کامپوز چندپلتفرمی را فعال و navigation-compose را به commonMain اضافه کنید."
+      },
+      {
+        "en": "For type-safe serializable routes apply the Kotlin serialization plugin and add compatible serialization dependencies.",
+        "fa": "برای مسیرهای نوع‌امن قابل سریال‌سازی، پلاگین Kotlin Serialization و وابستگی‌های سازگار را اضافه کنید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "2.10.0",
+      "channel": "stable",
+      "releasedAt": null,
+      "releaseNotes": {
+        "en": "Stable release; see upstream release notes.",
+        "fa": "نسخه پایدار؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/JetBrains/compose-multiplatform/releases"
+    }
+  ],
+  "examples": [
+    {
+      "id": "nav-host",
+      "title": {
+        "en": "Create a navigation graph",
+        "fa": "ایجاد گراف مسیریابی"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "2.10.0",
+      "code": "import androidx.compose.runtime.Composable\nimport androidx.navigation.compose.NavHost\nimport androidx.navigation.compose.composable\nimport androidx.navigation.compose.rememberNavController\n\n@Composable\nfun AppNavigation() {\n    val navController = rememberNavController()\n    NavHost(navController, startDestination = \"home\") {\n        composable(\"home\") { }\n        composable(\"details\") { }\n    }\n}",
+      "requiredArtifactIds": [
+        "compose"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Voyager",
+      "url": "https://github.com/adrielcafe/voyager",
+      "reason": {
+        "en": "Screen-based Compose navigation",
+        "fa": "مسیریابی مبتنی بر صفحه کامپوز"
+      }
+    }
+  ],
+  "metadataRepository": "JetBrains/compose-multiplatform-core"
+}

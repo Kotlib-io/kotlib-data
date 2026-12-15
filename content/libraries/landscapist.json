@@ -1,0 +1,216 @@
+{
+  "id": "landscapist",
+  "name": "Landscapist",
+  "publisher": "skydoves",
+  "iconUrl": "assets/logos/landscapist.png",
+  "summary": {
+    "en": "Pluggable image loading for Compose.",
+    "fa": "بارگذاری تصویر افزونه‌پذیر برای کامپوز."
+  },
+  "categoryIds": [
+    "image-loading"
+  ],
+  "tags": [
+    "image",
+    "compose",
+    "coil",
+    "animation",
+    "بارگذاری تصویر"
+  ],
+  "platforms": [
+    "android",
+    "ios",
+    "jvm",
+    "js",
+    "wasm"
+  ],
+  "license": "Apache-2.0",
+  "repositoryUrl": "https://github.com/skydoves/landscapist",
+  "latestStableVersion": "2.13.2",
+  "stars": null,
+  "isOfficial": false,
+  "isDeprecated": false,
+  "searchKeywords": [
+    "landscapist",
+    "image",
+    "compose",
+    "coil",
+    "animation",
+    "بارگذاری تصویر"
+  ],
+  "updatedAt": null,
+  "metadataUpdatedAt": null,
+  "overview": {
+    "headline": {
+      "en": "Pluggable image loading for Compose.",
+      "fa": "بارگذاری تصویر افزونه‌پذیر برای کامپوز."
+    },
+    "description": {
+      "en": "Display images in Compose with interchangeable engines and optional visual plugins.",
+      "fa": "تصاویر را در کامپوز با موتورهای قابل تعویض و افزونه‌های بصری اختیاری نمایش دهید."
+    },
+    "features": [
+      {
+        "en": "Coil3 integration",
+        "fa": "یکپارچگی با Coil3"
+      },
+      {
+        "en": "Image plugins",
+        "fa": "افزونه‌های تصویر"
+      },
+      {
+        "en": "Image loading states",
+        "fa": "وضعیت‌های بارگذاری تصویر"
+      }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/skydoves/landscapist",
+    "documentation": "https://skydoves.github.io/landscapist/",
+    "website": "https://skydoves.github.io/landscapist/",
+    "releases": "https://github.com/skydoves/landscapist/releases"
+  },
+  "installation": {
+    "type": "maven",
+    "repositories": [
+      "mavenCentral"
+    ],
+    "defaultArtifactId": "coil3",
+    "defaultSourceSet": "commonMain",
+    "versionAlias": "landscapist",
+    "artifacts": [
+      {
+        "id": "coil3",
+        "name": "landscapist-coil3",
+        "groupId": "com.github.skydoves",
+        "artifactId": "landscapist-coil3",
+        "alias": "landscapist-coil3",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.13.2"
+        ]
+      },
+      {
+        "id": "core",
+        "name": "landscapist-core",
+        "groupId": "com.github.skydoves",
+        "artifactId": "landscapist-core",
+        "alias": "landscapist-core",
+        "sourceSets": [
+          "commonMain"
+        ],
+        "platforms": [
+          "android",
+          "ios",
+          "jvm",
+          "js",
+          "wasm"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.13.2"
+        ]
+      },
+      {
+        "id": "glide",
+        "name": "landscapist-glide",
+        "groupId": "com.github.skydoves",
+        "artifactId": "landscapist-glide",
+        "alias": "landscapist-glide",
+        "sourceSets": [
+          "androidMain"
+        ],
+        "platforms": [
+          "android"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.13.2"
+        ]
+      },
+      {
+        "id": "fresco",
+        "name": "landscapist-fresco",
+        "groupId": "com.github.skydoves",
+        "artifactId": "landscapist-fresco",
+        "alias": "landscapist-fresco",
+        "sourceSets": [
+          "androidMain"
+        ],
+        "platforms": [
+          "android"
+        ],
+        "repository": "mavenCentral",
+        "configuration": "implementation",
+        "availableVersions": [
+          "2.13.2"
+        ]
+      }
+    ],
+    "plugins": [],
+    "configurationSteps": [
+      {
+        "en": "Enable Compose Multiplatform and add a supported image engine integration.",
+        "fa": "کامپوز چندپلتفرمی را فعال و یکپارچگی موتور تصویر سازگار را اضافه کنید."
+      },
+      {
+        "en": "For remote images configure networking for the chosen engine and grant Android INTERNET permission.",
+        "fa": "برای تصاویر اینترنتی شبکه موتور انتخابی را تنظیم و مجوز INTERNET اندروید را اضافه کنید."
+      }
+    ]
+  },
+  "versions": [
+    {
+      "version": "2.13.2",
+      "channel": "stable",
+      "releasedAt": "2026-09-23",
+      "releaseNotes": {
+        "en": "Stable release; see upstream release notes.",
+        "fa": "نسخه پایدار؛ یادداشت انتشار رسمی را ببینید."
+      },
+      "releaseUrl": "https://github.com/skydoves/landscapist/releases/tag/2.13.2"
+    }
+  ],
+  "examples": [
+    {
+      "id": "coil-image",
+      "title": {
+        "en": "Display an image with Coil3",
+        "fa": "نمایش تصویر با Coil3"
+      },
+      "language": "kotlin",
+      "sourceSet": "commonMain",
+      "testedVersion": null,
+      "targetVersion": "2.13.2",
+      "code": "import androidx.compose.runtime.Composable\nimport com.skydoves.landscapist.coil3.CoilImage\n\n@Composable\nfun RemoteImage(url: String) {\n    CoilImage(imageModel = { url })\n}",
+      "requiredArtifactIds": [
+        "coil3"
+      ]
+    }
+  ],
+  "previews": [],
+  "alternatives": [
+    {
+      "name": "Coil",
+      "url": "https://github.com/coil-kt/coil",
+      "reason": {
+        "en": "Direct Compose image loading",
+        "fa": "بارگذاری مستقیم تصویر در کامپوز"
+      }
+    }
+  ],
+  "metadataRepository": "skydoves/landscapist"
+}
