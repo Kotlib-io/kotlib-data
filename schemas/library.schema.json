@@ -327,7 +327,7 @@
                 "type": "array",
                 "items": {
                   "type": "string",
-                  "pattern": "^[a-z][A-Za-z0-9]*Main$"
+                  "pattern": "^[a-z][A-Za-z0-9]*(Main|Test)$"
                 },
                 "minItems": 1,
                 "uniqueItems": true
