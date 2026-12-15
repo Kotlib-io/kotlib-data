@@ -2,7 +2,7 @@
   "id": "decompose",
   "name": "Decompose",
   "publisher": "Arkadii Ivanov",
-  "iconUrl": "assets/logos/decompose.png",
+  "iconUrl": null,
   "summary": {
     "en": "Lifecycle-aware components and navigation for Kotlin.",
     "fa": "کامپوننت‌ها و مسیریابی سازگار با چرخه حیات برای کاتلین."

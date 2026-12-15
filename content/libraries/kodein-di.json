@@ -2,7 +2,7 @@
   "id": "kodein-di",
   "name": "Kodein-DI",
   "publisher": "KOSI",
-  "iconUrl": "assets/logos/kodein-di.png",
+  "iconUrl": null,
   "summary": {
     "en": "Kotlin dependency injection and retrieval.",
     "fa": "تزریق و دریافت وابستگی در کاتلین."

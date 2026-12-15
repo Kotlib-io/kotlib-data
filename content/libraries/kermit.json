@@ -2,7 +2,7 @@
   "id": "kermit",
   "name": "Kermit",
   "publisher": "Touchlab",
-  "iconUrl": "assets/logos/kermit.png",
+  "iconUrl": null,
   "summary": {
     "en": "Multiplatform logging for Kotlin.",
     "fa": "ثبت لاگ چندپلتفرمی برای کاتلین."

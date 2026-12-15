@@ -2,7 +2,7 @@
   "id": "compose-navigation",
   "name": "Compose Navigation",
   "publisher": "JetBrains / Google",
-  "iconUrl": "assets/logos/compose-navigation.png",
+  "iconUrl": null,
   "summary": {
     "en": "Navigation for Compose Multiplatform.",
     "fa": "مسیریابی برای کامپوز چندپلتفرمی."
@@ -155,5 +155,5 @@
       }
     }
   ],
-  "metadataRepository": "JetBrains/compose-multiplatform-core"
+  "metadataRepository": null
 }

@@ -2,13 +2,13 @@
   "id": "kamel",
   "name": "Kamel",
   "publisher": "Kamel Media",
-  "iconUrl": "assets/logos/kamel.png",
+  "iconUrl": null,
   "summary": {
     "en": "Asynchronous media loading for Compose Multiplatform.",
     "fa": "بارگذاری ناهمگام رسانه برای کامپوز چندپلتفرمی."
   },
   "categoryIds": [
-    "image-loading"
+    "images"
   ],
   "tags": [
     "image",

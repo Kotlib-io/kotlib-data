@@ -46,7 +46,7 @@ https://USERNAME.github.io/kotlib-data/api/v1/
 
 | Method | Path | Purpose |
 | --- | --- | --- |
-| GET | `manifest.json` | Schema version and content hash |
+| GET | `manifest.json` | App update metadata, schema version and content hash |
 | GET | `catalog.json` | Categories and searchable library summaries |
 | GET | `discover.json` | Curated home sections and collections |
 | GET | `libraries/{id}.json` | Installation, overview, versions, examples, previews and alternatives |
@@ -76,7 +76,7 @@ Copy a similar source file under `content/libraries/`, change its ID and metadat
 
 Create a public GitHub repository named `kotlib-data` and push these source files to `main`. In **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**. Run **Actions → Deploy Kotlib API → Run workflow** on `main`. The deployment job will show the actual URL. No personal access token or custom secret is needed for the provided workflows.
 
-The `update.yml` workflow requests a rebuild approximately every six hours. `update_metadata.py` reads GitHub stars and the latest GitHub release for configured repositories. It publishes updated stats in the deployment artifact without committing source changes. The workflow uploads `metadata-review` for maintainers. It does **not** automatically promote releases or claim Maven compatibility; maintainers verify artifacts and update source JSON. If upstream requests fail, deployment fails and the previously deployed site remains available. AndroidX's monorepo stars are intentionally not used for Room.
+The `update.yml` workflow requests a rebuild approximately every six hours. `update_metadata.py` reads GitHub stars and the latest GitHub release for configured repositories. It publishes updated stats in the deployment artifact without committing source changes. The workflow uploads `metadata-review` for maintainers. It does **not** automatically promote releases or claim Maven compatibility; maintainers verify artifacts and update source JSON. Upstream metadata failures are recorded in the review report and do not block valid deployments. Monorepo stars are not used for Room, DataStore or Compose Navigation.
 
 ## Starter content
 
@@ -93,3 +93,10 @@ Ktor 3.1.3, Coil 3.2.0, Koin 4.0.4, Room 2.7.2. These are pinned historical star
 ## License
 
 MIT for Kotlib's original code and original content (proposed default; confirm before publishing). Third-party library names, code and trademarks remain subject to their own licenses. Kotlib is an independent community project, not affiliated with JetBrains, Google, or upstream maintainers.
+
+## App update check
+
+Edit `content/app.json` after publishing a real app release. Set `appVersion`, a strictly increasing integer `appVersionCode`, and an HTTPS `appUpdateUrl`. Until configured, all three are null. Fetch the manifest on startup and compare version codes even if `dataVersion` is unchanged. Show an update action only for newer versions. The API does not install updates itself.
+
+Logos are optional. Missing logos are returned as `null`; existing files in `content/assets/logos/<id>.png` (or webp/jpg/gif) are discovered automatically. Image previews still require real files.
+

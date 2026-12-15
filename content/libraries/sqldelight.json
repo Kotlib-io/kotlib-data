@@ -2,13 +2,13 @@
   "id": "sqldelight",
   "name": "SQLDelight",
   "publisher": "SQLDelight Contributors",
-  "iconUrl": "assets/logos/sqldelight.png",
+  "iconUrl": null,
   "summary": {
     "en": "Generate type-safe Kotlin APIs from SQL.",
     "fa": "تولید API نوع‌امن کاتلین از SQL."
   },
   "categoryIds": [
-    "database"
+    "storage"
   ],
   "tags": [
     "sql",

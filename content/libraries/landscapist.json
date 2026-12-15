@@ -2,13 +2,13 @@
   "id": "landscapist",
   "name": "Landscapist",
   "publisher": "skydoves",
-  "iconUrl": "assets/logos/landscapist.png",
+  "iconUrl": null,
   "summary": {
     "en": "Pluggable image loading for Compose.",
     "fa": "بارگذاری تصویر افزونه‌پذیر برای کامپوز."
   },
   "categoryIds": [
-    "image-loading"
+    "images"
   ],
   "tags": [
     "image",

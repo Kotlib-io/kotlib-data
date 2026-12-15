@@ -2,7 +2,7 @@
   "id": "kotlinx-serialization",
   "name": "Kotlinx Serialization",
   "publisher": "JetBrains",
-  "iconUrl": "assets/logos/kotlinx-serialization.png",
+  "iconUrl": null,
   "summary": {
     "en": "Multiplatform serialization for Kotlin.",
     "fa": "سریال‌سازی داده‌ها برای کاتلین چندپلتفرمی."

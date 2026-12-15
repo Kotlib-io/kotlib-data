@@ -2,7 +2,7 @@
   "id": "napier",
   "name": "Napier",
   "publisher": "AAkira",
-  "iconUrl": "assets/logos/napier.png",
+  "iconUrl": null,
   "summary": {
     "en": "Simple logging for Kotlin Multiplatform.",
     "fa": "ثبت لاگ ساده برای کاتلین چندپلتفرمی."

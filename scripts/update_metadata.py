@@ -22,12 +22,25 @@ def refresh():
     for lib in libs:
         repo = lib['metadataRepository']
         if not repo: continue
-        data = get(f'https://api.github.com/repos/{repo}', token)
-        try: release = get(f'https://api.github.com/repos/{repo}/releases/latest', token)
-        except urllib.error.HTTPError as e:
-            if e.code != 404: raise
-            release = None
-        # All requests must succeed before writing any file; a failed deployment leaves live data intact.
+        try:
+            data = get(f'https://api.github.com/repos/{repo}', token)
+            try:
+                release = get(f'https://api.github.com/repos/{repo}/releases/latest', token)
+            except urllib.error.HTTPError as exc:
+                if exc.code != 404:
+                    raise
+                release = None
+            stars = data['stargazers_count']
+            if type(stars) is not int or stars < 0:
+                raise ValueError('Invalid upstream star count')
+            if release is not None:
+                if not isinstance(release['tag_name'], str) or not isinstance(release['html_url'], str):
+                    raise ValueError('Invalid upstream release metadata')
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            report.append({'libraryId': lib['id'], 'repository': repo,
+                           'status': 'fetch_failed', 'error': type(exc).__name__})
+            print(f'Warning: metadata unavailable for {lib["id"]} ({type(exc).__name__})')
+            continue
         if lib['stars'] != data['stargazers_count'] or lib['metadataUpdatedAt'] is None:
             lib['stars'] = data['stargazers_count']; lib['metadataUpdatedAt'] = now
         if release:

@@ -28,3 +28,5 @@ python -m unittest discover -s tests -v
 - [ ] Examples are tested or explicitly marked illustrative
 - [ ] Assets are licensed / original
 - [ ] No changes to user-specific data, tokens or generated files
+
+Logos are optional. Set `iconUrl` to null or omit it; existing logos named after the library ID are discovered automatically.

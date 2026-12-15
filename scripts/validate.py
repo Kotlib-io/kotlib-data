@@ -28,12 +28,22 @@ def unique(items, key, label):
     check(len(set(values)) == len(values), f'Duplicate {label}: {values}')
     return set(values)
 
+def read_app_release():
+    release = read(CONTENT / 'app.json')
+    schema('app', release)
+    return release
+
+
 def validate_content():
+    read_app_release()
     categories = read(CONTENT / 'categories.json'); schema('categories', categories)
     category_ids = unique(categories, 'id', 'category IDs')
     libs = []
     for path in sorted((CONTENT / 'libraries').glob('*.json')):
-        d = read(path); schema('library', d)
+        try:
+            d = read(path); schema('library', d)
+        except (ValueError, OSError) as exc:
+            raise ValueError(f'{path}: {exc}') from exc
         check(path.stem == d['id'], f'{path}: filename must match ID')
         libs.append(d)
     check(bool(libs), 'No libraries')
@@ -65,7 +75,7 @@ def validate_content():
                     check(ex['targetVersion'] in a['availableVersions'], f'{id}: example artifact version missing')
         for alt in d['alternatives']:
             check('libraryId' not in alt or (alt['libraryId'] in lib_ids and alt['libraryId'] != id), f'{id}: invalid alternative')
-        paths = ([d['iconUrl']] if d['iconUrl'] else []) + [p['url'] for p in d['previews'] if p['type'] == 'image']
+        paths = [p['url'] for p in d['previews'] if p['type'] == 'image']
         for path in paths:
             check((CONTENT / path).is_file(), f'{id}: missing asset {path}')
     discover = read(CONTENT / 'discover.json'); schema('discover', discover)

@@ -2,7 +2,7 @@
   "id": "voyager",
   "name": "Voyager",
   "publisher": "Adriel Café",
-  "iconUrl": "assets/logos/voyager.png",
+  "iconUrl": null,
   "summary": {
     "en": "Screen-based navigation for Compose Multiplatform.",
     "fa": "مسیریابی مبتنی بر صفحه برای کامپوز چندپلتفرمی."

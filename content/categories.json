@@ -70,5 +70,32 @@
     },
     "icon": "flask",
     "order": 7
+  },
+  {
+    "id": "concurrency",
+    "name": {
+      "en": "Concurrency",
+      "fa": "هم‌زمانی"
+    },
+    "icon": "workflow",
+    "order": 8
+  },
+  {
+    "id": "serialization",
+    "name": {
+      "en": "Serialization",
+      "fa": "سریال‌سازی"
+    },
+    "icon": "braces",
+    "order": 9
+  },
+  {
+    "id": "logging",
+    "name": {
+      "en": "Logging",
+      "fa": "ثبت لاگ"
+    },
+    "icon": "terminal",
+    "order": 10
   }
 ]

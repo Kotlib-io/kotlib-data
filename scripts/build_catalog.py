@@ -6,7 +6,7 @@ import tempfile
 from copy import deepcopy
 from pathlib import Path
 from datetime import datetime, timezone
-from validate import CONTENT, OUTPUT, DETAIL_KEYS, validate_content, validate_output
+from validate import CONTENT, OUTPUT, DETAIL_KEYS, validate_content, validate_output, read_app_release
 
 def digest(value):
     return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
@@ -17,6 +17,7 @@ def write(path, value):
 
 def build():
     cats, libs, discover = validate_content()
+    app_release = read_app_release()
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=OUTPUT.parent) as tmp:
         stage = Path(tmp) / 'v1'; stage.mkdir()
@@ -31,7 +32,11 @@ def build():
             return output.as_posix()
         for original in libs:
             lib = deepcopy(original)
-            if lib['iconUrl']: lib['iconUrl'] = publish_asset(lib['iconUrl'])
+            candidates = [lib.get('iconUrl')] + [
+                f'assets/logos/{lib["id"]}.{ext}' for ext in ('png', 'webp', 'jpg', 'gif')
+            ]
+            icon = next((p for p in candidates if p and (CONTENT / p).is_file()), None)
+            lib['iconUrl'] = publish_asset(icon) if icon else None
             for preview in lib['previews']:
                 if preview['type'] == 'image': preview['url'] = publish_asset(preview['url'])
             detail = {'schemaVersion': 1, **{k:lib[k] for k in ('id', 'name', 'publisher', *DETAIL_KEYS)}}
@@ -44,7 +49,7 @@ def build():
         data_version = digest({'catalog':catalog,'discover':discover})
         write(stage / 'catalog.json', {**catalog,'dataVersion':data_version})
         write(stage / 'discover.json', {**discover,'dataVersion':data_version})
-        write(stage / 'manifest.json', {'schemaVersion':1,'dataVersion':data_version,'updatedAt':datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z'),'libraryCount':len(cards),'files':{'catalog':'catalog.json','discover':'discover.json'},'supportedLanguages':['en','fa'],'defaultLanguage':'en'})
+        write(stage / 'manifest.json', {'schemaVersion':1,'dataVersion':data_version,'updatedAt':datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z'),'libraryCount':len(cards),'files':{'catalog':'catalog.json','discover':'discover.json'},'supportedLanguages':['en','fa'],'defaultLanguage':'en', **app_release})
         validate_output(stage)
         # Only replace generated output after the complete staging directory passes checks.
         if OUTPUT.exists(): shutil.rmtree(OUTPUT)

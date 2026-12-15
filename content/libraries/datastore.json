@@ -2,7 +2,7 @@
   "id": "datastore",
   "name": "DataStore",
   "publisher": "Google",
-  "iconUrl": "assets/logos/datastore.png",
+  "iconUrl": null,
   "summary": {
     "en": "Asynchronous persistent data storage.",
     "fa": "ذخیره‌سازی پایدار و ناهمگام داده‌ها."
@@ -177,5 +177,5 @@
       }
     }
   ],
-  "metadataRepository": "androidx/androidx"
+  "metadataRepository": null
 }

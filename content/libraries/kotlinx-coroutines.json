@@ -2,7 +2,7 @@
   "id": "kotlinx-coroutines",
   "name": "Kotlinx Coroutines",
   "publisher": "JetBrains",
-  "iconUrl": "assets/logos/kotlinx-coroutines.png",
+  "iconUrl": null,
   "summary": {
     "en": "Asynchronous programming and concurrency for Kotlin.",
     "fa": "برنامه‌نویسی ناهمگام و مدیریت هم‌زمانی در کاتلین."

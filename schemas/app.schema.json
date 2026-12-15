@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "appVersion": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "maxLength": 100,
+      "pattern": "^[0-9][0-9A-Za-z.+_-]*$"
+    },
+    "appVersionCode": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "appUpdateUrl": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https://[^\\s]+$"
+    }
+  },
+  "required": [
+    "appVersion",
+    "appVersionCode",
+    "appUpdateUrl"
+  ],
+  "oneOf": [
+    {
+      "properties": {
+        "appVersion": {
+          "type": "null"
+        },
+        "appVersionCode": {
+          "type": "null"
+        },
+        "appUpdateUrl": {
+          "type": "null"
+        }
+      }
+    },
+    {
+      "properties": {
+        "appVersion": {
+          "type": "string"
+        },
+        "appVersionCode": {
+          "type": "integer"
+        },
+        "appUpdateUrl": {
+          "type": "string"
+        }
+      }
+    }
+  ],
+  "additionalProperties": false
+}

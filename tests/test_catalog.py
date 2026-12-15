@@ -62,8 +62,47 @@ class CatalogTests(unittest.TestCase):
         with (self.content/'assets/logos/ktor.png').open('ab') as f: f.write(b'changed')
         build_catalog.build(); self.assertNotEqual(version, validate.read(self.output/'manifest.json')['dataVersion'])
 
-    def test_missing_asset(self):
+    def test_missing_logo_is_null(self):
         (self.content/'assets/logos/ktor.png').unlink()
-        with self.assertRaisesRegex(ValueError,'missing asset'): validate.validate_content()
+        self.edit('libraries/kamel.json', lambda d: d.pop('iconUrl', None))
+        build_catalog.build()
+        cards = {d['id']: d for d in validate.read(self.output/'catalog.json')['libraries']}
+        self.assertIsNone(cards['ktor']['iconUrl'])
+        self.assertIsNone(cards['kamel']['iconUrl'])
+
+    def test_logo_auto_discovery(self):
+        self.edit('libraries/coil.json', lambda d: d.pop('iconUrl', None))
+        build_catalog.build()
+        card = next(d for d in validate.read(self.output/'catalog.json')['libraries'] if d['id'] == 'coil')
+        self.assertIsNotNone(card['iconUrl'])
+        self.assertTrue((self.output / card['iconUrl']).is_file())
+
+    def test_missing_preview_still_rejected(self):
+        (self.content/'assets/previews/coil.png').unlink()
+        with self.assertRaisesRegex(ValueError, 'missing asset'): validate.validate_content()
+
+    def test_app_release_independent_of_catalog(self):
+        build_catalog.build()
+        before = validate.read(self.output/'manifest.json')
+        release = {'appVersion': '2.0.0', 'appVersionCode': 20, 'appUpdateUrl': 'https://example.com/releases'}
+        build_catalog.write(self.content/'app.json', release)
+        build_catalog.build()
+        after = validate.read(self.output/'manifest.json')
+        self.assertEqual(before['dataVersion'], after['dataVersion'])
+        for key, value in release.items():
+            self.assertEqual(after[key], value)
+
+    def test_partial_app_release_rejected(self):
+        self.edit('app.json', lambda d: d.update(appVersion='2.0.0', appVersionCode=None, appUpdateUrl=None))
+        with self.assertRaises(ValueError): validate.validate_content()
+
+    def test_metadata_failure_is_nonfatal(self):
+        import update_metadata
+        before = validate.read(self.content/'libraries/ktor.json')
+        with patch.object(update_metadata, 'CONTENT', self.content), patch.object(update_metadata, 'get', side_effect=TimeoutError):
+            report = update_metadata.refresh()
+        self.assertTrue(any(x.get('status') == 'fetch_failed' for x in report))
+        self.assertEqual(before, validate.read(self.content/'libraries/ktor.json'))
+        build_catalog.build()
 
 if __name__ == '__main__': unittest.main()

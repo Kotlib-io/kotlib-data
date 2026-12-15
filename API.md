@@ -79,7 +79,10 @@ data class ManifestDto(
     val libraryCount: Int,
     val files: ManifestFilesDto,
     val supportedLanguages: List<String>,
-    val defaultLanguage: String
+    val defaultLanguage: String,
+    val appVersion: String? = null,
+    val appVersionCode: Long? = null,
+    val appUpdateUrl: String? = null
 )
 @Serializable
 data class ManifestFilesDto(val catalog: String, val discover: String)
@@ -96,3 +99,7 @@ Cache searchable card columns (including normalized bilingual text), cross-refer
 ## Consistency limits
 
 GitHub Pages is static hosting; it has no API-side search, pagination, auth or uptime guarantee. A mixed-generation fetch can occur during deployment/cache propagation; compare revision and hash fields and retain old data on mismatch. The current starter uses stable endpoint paths rather than retaining immutable release snapshots. A future release can add immutable snapshots and HTTP conditional requests if needed.
+
+## App update and optional logos
+
+Compare remote appVersionCode against the installed build code on every startup, independently of dataVersion. A null release disables the update prompt. Open only a trusted HTTPS release URL when a newer build is available. The catalog iconUrl is null if no logo exists.
